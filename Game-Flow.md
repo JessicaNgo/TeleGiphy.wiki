@@ -1,2 +1,2 @@
 # Game flow for players
-![](https://content-na.drive.amazonaws.com/cdproxy/templink/7-SKGD8rtsu3p3-p0OpWOC9rARE6DILa2NnX0CxXSWsLAYspN/alt/thumb?viewBox=761)
+![](https://www.amazon.com/clouddrive/share/SPiLqCUf9U33xFVCPhRL3vkMYeOjex9rIG36ulf6j2N?v=grid&ref_=cd_ph_share_link_copy)
